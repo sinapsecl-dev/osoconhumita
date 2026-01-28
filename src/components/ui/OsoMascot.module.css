@@ -1,0 +1,164 @@
+.mascot {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sizes */
+.small {
+    width: 48px;
+    height: 48px;
+}
+
+.medium {
+    width: 80px;
+    height: 80px;
+}
+
+.large {
+    width: 120px;
+    height: 120px;
+}
+
+/* Positions */
+.inline {
+    position: relative;
+}
+
+.bottomLeft {
+    position: fixed;
+    bottom: var(--spacing-6);
+    left: var(--spacing-6);
+    z-index: 100;
+}
+
+.bottomRight {
+    position: fixed;
+    bottom: var(--spacing-6);
+    right: var(--spacing-6);
+    z-index: 100;
+}
+
+/* Oso Container */
+.osoContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.osoSvg {
+    width: 100%;
+    height: 100%;
+}
+
+/* Bear parts colors */
+.ear {
+    fill: #4a3728;
+}
+
+.earInner {
+    fill: #d4a574;
+}
+
+.head {
+    fill: #5c4033;
+}
+
+.snout {
+    fill: #d4a574;
+}
+
+.nose {
+    fill: #1a1a1a;
+}
+
+.eyeBall {
+    fill: #1a1a1a;
+}
+
+.eyePupil {
+    fill: #ffffff;
+}
+
+.eyeShine {
+    fill: #ffffff;
+}
+
+.eyeWink,
+.eyeHappy {
+    stroke: #1a1a1a;
+}
+
+.mouthSmile,
+.mouthNormal {
+    stroke: #1a1a1a;
+}
+
+.blush {
+    fill: #ff9999;
+}
+
+/* Paws (for shy state) */
+.paw {
+    fill: #5c4033;
+}
+
+.pawPad {
+    fill: #d4a574;
+}
+
+/* Bowtie / Humita */
+.bowtieLeft {
+    fill: var(--volt-lime, #c8ff00);
+}
+
+.bowtieKnot {
+    fill: var(--forest-green, #1a3a32);
+}
+
+/* Thinking bubbles */
+.thinkingBubbles {
+    position: absolute;
+    top: -10px;
+    right: -5px;
+    display: flex;
+    gap: 4px;
+}
+
+.bubble {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--volt-lime, #c8ff00);
+}
+
+.bubble:nth-child(2) {
+    width: 6px;
+    height: 6px;
+}
+
+.bubble:nth-child(3) {
+    width: 4px;
+    height: 4px;
+}
+
+/* Hover animation for the mascot */
+.mascot:hover .osoSvg {
+    animation: wiggle 0.5s ease-in-out;
+}
+
+@keyframes wiggle {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-5deg);
+    }
+
+    75% {
+        transform: rotate(5deg);
+    }
+}
